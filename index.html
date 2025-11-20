@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Beranda – Kalkulator Pupuk</title>
+<style>
+  :root{
+    --bg1:#e7f7e9;
+    --bg2:#bfe6bf;
+    --card:#ffffffcc;
+    --accent:#2f8a3a;
+    --dark:#164e21;
+  }
+  /* full green farm-like background with furrow stripes */
+  html,body{height:100%;}
+  body{
+    margin:0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background:
+      radial-gradient(circle at 10% 10%, rgba(255,255,255,0.04), transparent 10%),
+      repeating-linear-gradient( -30deg, rgba(0,0,0,0.02) 0 6px, rgba(255,255,255,0.01) 6px 12px),
+      linear-gradient(180deg,#c6edc6 0%, #9fdc9f 40%, #6fbf6f 100%);
+    color:var(--dark);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+
+  .container{max-width:1000px;margin:32px auto;padding:24px;}
+
+  header{
+    display:flex;align-items:center;gap:16px;margin-bottom:18px;
+  }
+  .logo{
+    width:72px;height:72px;border-radius:12px;
+    background:linear-gradient(135deg,var(--accent),#55b64e);
+    display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;
+    box-shadow:0 6px 18px rgba(0,0,0,0.12);
+    font-size:28px;
+  }
+  h1{margin:0;font-size:22px;letter-spacing:0.2px;}
+
+  nav{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;}
+  nav a{
+    background:var(--card);padding:10px 14px;border-radius:10px;color:var(--dark);
+    text-decoration:none;font-weight:600;box-shadow:0 4px 10px rgba(0,0,0,0.06);
+  }
+
+  .hero{
+    background: linear-gradient(180deg, rgba(255,255,255,0.25), rgba(255,255,255,0.06));
+    padding:18px;border-radius:14px;margin-top:16px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.06);
+  }
+
+  .content{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px;}
+  img{width:50%;border-radius:10px;border:0;box-shadow:0 8px 20px rgba(0,0,0,0.08);}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px;}
+  .card{
+    background:var(--card);padding:14px;border-radius:12px;text-align:center;
+    box-shadow:0 8px 18px rgba(7,20,10,0.06);cursor:pointer;
+    transition:transform .14s ease, box-shadow .14s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:0 18px 30px rgba(7,20,10,0.10);}
+  .card .emoji{font-size:28px;margin-bottom:8px;display:block;}
+  p.lead{margin:0;color:#0f3c15;}
+
+  footer{margin-top:22px;padding:14px;border-radius:10px;background:#ffffff22;color:#08320f;text-align:center;}
+  @media (max-width:640px){
+    iframe{height:220px;}
+    .logo{width:56px;height:56px;font-size:22px;}
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Ag</div>
+      <div>
+        <h1>Kalkulator Dosis Anjuran Pupuk</h1>
+        <small>Panduan dan alat hitung cepat untuk Padi, Jagung, Kedelai & Hortikultura</small>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h2 style="margin:0 0 8px 0;">Mengapa dosis pupuk penting?</h2>
+      <p class="lead">Pemberian pupuk tepat waktu dan jumlah membantu tanaman mendapat nutrisi optimal: menaikkan hasil, mengurangi pemborosan dan menjaga kesehatan tanah. Di website ini Anda belajar konsep, melihat video penjelasan, lalu menghitung kebutuhan pupuk sesuai luas lahan.</p>
+    </section>
+
+    <section class="hero">
+      <h2 style="margin:0 0 8px 0;">Klik tombol ini untuk melihat video tutorial dosis pupuk tanaman pertanian &#128514; &#9996; </h2>
+    </section>
+
+      <div class="content">
+  <a style="text-align: center;" width="50%" href="https://youtu.be/zdokZFXmNrs?si=O6t08kywOH-lzCb4"><img src="foto1.png" width="50%"/></a>
+</div>
+
+      <div>
+        <h3>Coba Kalkulator</h3>
+        <div class="cards">
+          <a class="card" href="padi.html"><span class="emoji">🍚</span><strong>Padi Sawah</strong><div style="margin-top:8px;">Hitung kebutuhan pupuk padi</div></a>
+          <a class="card" href="jagung.html"><span class="emoji">🌽</span><strong>Jagung</strong><div style="margin-top:8px;">Hitung kebutuhan pupuk jagung</div></a>
+          <a class="card" href="kedelai.html"><span class="emoji">🌱</span><strong>Kedelai</strong><div style="margin-top:8px;">Hitung kebutuhan pupuk kedelai</div></a>
+          <a class="card" href="hortikultura.html"><span class="emoji">🥦</span><strong>Hortikultura</strong><div style="margin-top:8px;">Perhitungan umum hortikultura</div></a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div>© 2025 Kalkulator Pupuk — Gunakan hasil sebagai panduan. Konsultasikan uji tanah untuk rekomendasi detil.</div>
+    </footer>
+  </div>
+</body>
+</html>
